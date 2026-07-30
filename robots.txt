@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hm-stars.github.io/readme-hz1wgp/sitemap.xml
